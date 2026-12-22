@@ -62,6 +62,10 @@ python fenicsx_3d_hyperelastic_cantilever.py
 - `u_timeseries.xdmf`
 - `u_timeseries.h5`
 
+## Simulation Results
+
+![Hyperelastic Cantilever Deformation](deformation.gif)
+
 ## References
 
 Dokken, J. S., and Wells, G. N.
